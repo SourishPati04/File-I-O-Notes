@@ -1,0 +1,57 @@
+
+
+
+
+This shows what you would see in your terminal when you run the program, including user inputs.
+
+-----
+
+## Sample Output
+
+This example demonstrates a user starting the app, adding two notes, viewing them, and then exiting.
+
+```bash
+$ java NotesApp
+
+--- Simple Notes App ---
+1. Write a new note 📝
+2. Read all notes 📖
+3. Exit 👋
+Enter your choice: 2
+No notes found. Start by writing one!
+
+--- Simple Notes App ---
+1. Write a new note 📝
+2. Read all notes 📖
+3. Exit 👋
+Enter your choice: 1
+Enter your note and press Enter: Finish the project report.
+✅ Note saved successfully!
+
+--- Simple Notes App ---
+1. Write a new note 📝
+2. Read all notes 📖
+3. Exit 👋
+Enter your choice: 1
+Enter your note and press Enter: Buy groceries on the way home.
+✅ Note saved successfully!
+
+--- Simple Notes App ---
+1. Write a new note 📝
+2. Read all notes 📖
+3. Exit 👋
+Enter your choice: 2
+
+--- Your Notes ---
+1. Finish the project report.
+2. Buy groceries on the way home.
+--- End of Notes ---
+
+--- Simple Notes App ---
+1. Write a new note 📝
+2. Read all notes 📖
+3. Exit 👋
+Enter your choice: 3
+Exiting application. Goodbye!
+$
+```
